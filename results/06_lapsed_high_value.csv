@@ -1,0 +1,4 @@
+status,customers,past_revenue_gbp,share_of_top_customers_pct
+1. active (0-90 days),967,11690139.0,82.6
+2. slipping (91-180 days),92,524652.0,7.9
+3. lapsed (over 180 days),112,956636.0,9.6
