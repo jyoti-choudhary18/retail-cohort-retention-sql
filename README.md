@@ -47,9 +47,3 @@ python analyze.py
 ```
 
 To rebuild `orders.csv`, download the raw file and run `python prepare_data.py path/to/online_retail_II.csv`. The raw file is about 95 MB, so it is not in this repository.
-
-## Credits
-
-Data: D. Chen, [Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii), UCI Machine Learning Repository, CC BY 4.0. Cleaned and grouped by order for this project.
-
-Code and write-up developed with AI assistance (Claude).
